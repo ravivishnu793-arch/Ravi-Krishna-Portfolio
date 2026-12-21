@@ -21,7 +21,7 @@ import ibmDesignCertificate from '../assets/Portfolio/certificates/IBMDesign2025
 // values below and they'll flow through the whole site automatically.
 
 export const STORAGE_KEY = 'ravi_portfolio_data_v1';
-export const DATA_VERSION = 6;
+export const DATA_VERSION = 7;
 
 export const profileImage = profileImageAsset;
 export const certificateImages = {
@@ -137,14 +137,14 @@ export const defaultData = {
     },
     {
       id: 'pr-3',
-      title: 'Cricket Player Statistic Manager',
-      category: 'Web Development',
+      title: 'CricketIQ',
+      category: 'WEB DEVELOPMENT',
       featured: false,
-      description: 'A cricket statistics application focused on player and match statistics.',
+      description: 'Cricket Players Statistics Manager: a web app for managing and viewing cricket player statistics.',
       technologies: ['React', 'JavaScript', 'HTML', 'CSS'],
       image: '',
       github: '',
-      live: '',
+      live: 'https://cricket-iq-rho.vercel.app',
     },
     {
       id: 'pr-4',

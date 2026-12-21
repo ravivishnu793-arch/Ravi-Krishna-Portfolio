@@ -13,8 +13,15 @@ function normalizeImageDefaults(data) {
     data[field].forEach((item, index) => {
       if (!item || typeof item !== 'object') return;
 
-      if (field === 'projects' && item.title === 'Ravi Cric Stats') {
-        item.title = 'Cricket Player Statistic Manager';
+      if (
+        field === 'projects' &&
+        item.title === 'Ravi Cric Stats'
+      ) {
+        item.title = 'CricketIQ';
+        item.category = 'WEB DEVELOPMENT';
+        item.description = 'Cricket Players Statistics Manager: a web app for managing and viewing cricket player statistics.';
+        item.technologies = ['React', 'JavaScript', 'HTML', 'CSS'];
+        item.live = 'https://cricket-iq-rho.vercel.app';
       }
 
       if (field === 'certificates') {
