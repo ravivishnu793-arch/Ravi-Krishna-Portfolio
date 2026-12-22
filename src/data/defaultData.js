@@ -21,7 +21,7 @@ import ibmDesignCertificate from '../assets/Portfolio/certificates/IBMDesign2025
 // values below and they'll flow through the whole site automatically.
 
 export const STORAGE_KEY = 'ravi_portfolio_data_v1';
-export const DATA_VERSION = 7;
+export const DATA_VERSION = 8;
 
 export const profileImage = profileImageAsset;
 export const certificateImages = {
@@ -148,14 +148,14 @@ export const defaultData = {
     },
     {
       id: 'pr-4',
-      title: 'Eye-Tracking Controlled Mouse',
-      category: 'Computer Vision',
+      title: 'Hand Gesture Controlled Mouse Pro',
+      category: 'COMPUTER VISION',
       featured: false,
-      description: 'Computer vision project that enables mouse control using eye movement.',
-      technologies: ['Python', 'OpenCV', 'Computer Vision'],
+      description: 'Control a Windows PC with hand gestures from a webcam. MediaPipe hand tracking turns gestures into cursor movement, left, right and double clicks, and scrolling. Optional voice commands handle clicks, scrolling, opening a few apps, and controlling the app. A dashboard provides a live webcam preview, guided calibration, and a test mode that never moves the real mouse.',
+      technologies: ['Python', 'MediaPipe', 'OpenCV', 'PyAutoGUI', 'CustomTkinter', 'Computer Vision'],
       image: '',
-      github: '',
-      live: '',
+      github: 'https://github.com/ravivishnu793-arch/Hand-Gesture-Controlled-Mouse-Pro',
+      live: 'https://github.com/ravivishnu793-arch/Hand-Gesture-Controlled-Mouse-Pro',
     },
     {
       id: 'pr-5',

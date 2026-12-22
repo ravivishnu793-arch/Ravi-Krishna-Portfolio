@@ -46,7 +46,7 @@ const ProjectCard = ({ project, onOpen, index }) => {
 
         {project.technologies?.length > 0 && (
           <div className="flex flex-wrap gap-1.5 mt-auto pt-2">
-            {project.technologies.slice(0, 4).map((tech) => (
+            {project.technologies.slice(0, project.id === 'pr-4' ? 6 : 4).map((tech) => (
               <span key={tech} className="text-[10px] font-mono text-white/70 bg-white/5 border border-white/10 px-2 py-0.5 rounded">
                 {tech}
               </span>
